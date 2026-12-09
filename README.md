@@ -109,6 +109,7 @@ Three principles for picking tools that stick:
 | **[Reclaim](https://reclaim.ai)** 🟢 | AI calendar defragmenter | Auto-schedules focus blocks, habits, and buffers around meetings |
 | **[Otter](https://otter.ai)** 🟢 | Meeting capture + searchable transcripts | Stop taking notes; later search "what did we decide about X" |
 | **[Notion AI](https://notion.so)** 🟢💸 | Notes/docs with built-in AI | Turn messy notes into a structured doc; auto-generate task lists |
+| **[Orkas](https://orkas.ai/)** 🟢 | Open-source desktop AI workspace for macOS and Windows; model use may cost extra | Each week, give it your project notes and task updates; review a draft status report and follow-up checklist |
 
 > **🍳 Recipe — morning triage in 5 minutes**
 > Each morning, have your assistant read overnight email + today's calendar and produce: *3 things that need a reply, 2 schedule conflicts, 1 thing you're forgetting.* Approve the drafted replies. Done.
@@ -217,7 +218,7 @@ Three principles for picking tools that stick:
 
 > Every tool in one place — alphabetical, so you can scan tags at a glance. `↗` jumps to the section.
 
-`📊 23 tools · 4 life areas · 4 builder starter projects · 6 frontier gaps · last reviewed May 2026`
+`📊 24 tools · 4 life areas · 4 builder starter projects · 6 frontier gaps · last reviewed May 2026`
 
 | Tool | Category | Tags | Section |
 |---|---|---|---|
@@ -237,6 +238,7 @@ Three principles for picking tools that stick:
 | [NotebookLM](https://notebooklm.google.com) | Learning & Creativity | 🟢 🆕 | [↗](#-learning--creativity) |
 | [Notion AI](https://notion.so) | Productivity | 🟢 💸 | [↗](#-productivity--time) |
 | [Ollama](https://ollama.com) | Privacy / Local | 🔧 🔒 | [↗](#-privacy-first--local) |
+| [Orkas](https://orkas.ai/) | Productivity | 🟢 | [↗](#-productivity--time) |
 | [Otter](https://otter.ai) | Productivity | 🟢 | [↗](#-productivity--time) |
 | [Perplexity](https://perplexity.ai) | Learning & Creativity | 🟢 | [↗](#-learning--creativity) |
 | [Reclaim](https://reclaim.ai) | Productivity | 🟢 | [↗](#-productivity--time) |
