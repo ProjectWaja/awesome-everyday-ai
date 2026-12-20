@@ -108,6 +108,7 @@ Three principles for picking tools that stick:
 | **[Claude](https://claude.ai)** 🟢 | Strong reasoning + writing assistant | Long-document summaries, drafting, "think through this decision with me" |
 | **[Reclaim](https://reclaim.ai)** 🟢 | AI calendar defragmenter | Auto-schedules focus blocks, habits, and buffers around meetings |
 | **[Otter](https://otter.ai)** 🟢 | Meeting capture + searchable transcripts | Stop taking notes; later search "what did we decide about X" |
+| **[ReMynd](https://remyndai.com)** | macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support | Ask your AI agents about what you saw, heard, or worked on through MCP |
 | **[Notion AI](https://notion.so)** 🟢💸 | Notes/docs with built-in AI | Turn messy notes into a structured doc; auto-generate task lists |
 
 > **🍳 Recipe — morning triage in 5 minutes**
